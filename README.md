@@ -10,7 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-gabriel-983578407/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/EduardoDev421)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat&logo=googlechrome&logoColor=white)](SEU_LINK_AQUI)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat&logo=googlechrome&logoColor=white)]((https://meuportfolio-lac-zeta.vercel.app/Front-End/pages/MeuPortfolio.html))
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/5561994572403)
 [![Gmail](https://img.shields.io/badge/Gmail-DC2626?style=flat&logo=gmail&logoColor=white)](mailto:Eg361341@gmail.com)
 
