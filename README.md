@@ -143,7 +143,7 @@ Aplicativo mobile para gerenciamento e divulgação do cardápio de uma cafeteri
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="20">
 
 <br><br>
-<a href="https://github.com/EduardoDev421/IncomeOfHouse-Mobile"> 
+<a href="https://github.com/EduardoDev421/CafeCentral-Mobile"> 
 <img src="https://img.shields.io/badge/Ver%20Projeto-GitHub-181717?style=flat&logo=github&logoColor=white" /> 
 </a>
 </td>
